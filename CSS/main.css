@@ -1444,7 +1444,7 @@ a {
   padding-top: var(--main-padding-top);
   padding-bottom: var(--main-padding-bottom);
   position: relative;
-  background-image: url("/IMGs/stats.jpg");
+  background-image: url("../IMGs/stats.jpg");
   background-size: cover;
   min-height: 300px;
 }
@@ -1539,7 +1539,7 @@ a {
   flex-wrap: wrap;
 }
 .discount .image {
-  background-image: url("/IMGs/main-discount.jpg");
+  background-image: url("../IMGs/main-discount.jpg");
   background-size: cover;
   color: white;
   flex-basis: 50%;
@@ -1891,10 +1891,10 @@ a {
 }
 @keyframes change-background {
   0%, 100% {
-    background-image: url("/IMGs/main-discount.jpg");
+    background-image: url("../IMGs/main-discount.jpg");
   }
   50% {
-    background-image: url("/IMGs/secondary-discount.png");
+    background-image: url("../IMGs/secondary-discount.png");
   }
 }
 /* End Animation */
